@@ -19,6 +19,7 @@ export const siteUrl =
 
 export const nav = [
   { href: "/#about", label: "About" },
+  { href: "/#lab", label: "Demo" },
   { href: "/#projects", label: "Projects" },
   { href: "/#skills", label: "Skills" },
   { href: "/#education", label: "Education" },
