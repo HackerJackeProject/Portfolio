@@ -12,6 +12,5 @@ npm run build
 - `lib/site.ts`: email, LinkedIn, GitHub, headline
 - `lib/content.ts`: projects (add `repo` URLs), merged contributions, skills
 
-## Deploy on Vercel
-Push this folder to a GitHub repository, then import it at vercel.com/new. No settings are needed.
-Set `NEXT_PUBLIC_SITE_URL` only if you use a custom domain.
+## Deploy on GitHub Pages
+Set Settings > Pages > Source to GitHub Actions, then push to `main`.
