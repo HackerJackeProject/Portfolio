@@ -9,11 +9,11 @@ import "./globals.css";
 const title = `${site.name} | Software Developer`;
 
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
+  metadataBase: new URL(new URL(siteUrl).origin),
   title: { default: title, template: `%s | ${site.name}` },
   description: `${site.headline}. ${site.intro}`,
   authors: [{ name: site.name }],
-  openGraph: { title, description: site.intro, url: "/", siteName: site.name, type: "website" },
+  openGraph: { title, description: site.intro, url: siteUrl, siteName: site.name, type: "website" },
   twitter: { card: "summary_large_image", title, description: site.intro },
 };
 export const viewport: Viewport = { themeColor: "#08090b", colorScheme: "dark" };
