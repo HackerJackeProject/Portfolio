@@ -24,7 +24,7 @@ export default function ContactForm() {
       setStatus("Email is not set up yet. Please reach me through GitHub.");
     }
   }
-
+ 
   return (
     <form onSubmit={submit} className="grid gap-4 sm:grid-cols-2">
       <label className="text-sm text-muted">Name<input name="name" required autoComplete="name" className={field} /></label>
