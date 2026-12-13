@@ -21,7 +21,9 @@ jobs:
           cache: npm
       - id: pages
         uses: actions/configure-pages@v5
+      - run: rm -f app/opengraph-image.tsx # old file from the first version
       - run: npm ci
+      - run: npm test
       - run: npm run build
         env:
           PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
