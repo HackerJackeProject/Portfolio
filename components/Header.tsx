@@ -12,8 +12,8 @@ export default function Header() {
   }, []);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-bg/85 backdrop-blur">
-      <nav aria-label="Main" className="mx-auto flex h-16 max-w-5xl items-center justify-between px-5">
+    <header className="fixed inset-x-3 top-3 z-40 mx-auto max-w-6xl rounded-2xl border border-line bg-bg/80 backdrop-blur-xl">
+      <nav aria-label="Main" className="flex h-14 items-center justify-between px-5">
         <Link href="/" onClick={() => setOpen(false)} className="font-semibold tracking-tight">
           {site.name}
         </Link>
