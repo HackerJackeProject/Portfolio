@@ -7,7 +7,6 @@ export type Project = {
   repo?: string; // add the URL to show a "View source" link
   note?: string;
 };
-
 export const projects: Project[] = [
   {
     name: "DoseLab",
